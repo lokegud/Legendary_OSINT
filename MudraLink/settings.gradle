@@ -1,0 +1,27 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // Mudra SDK hosted on JitPack - requires auth token in gradle.properties
+        maven {
+            url 'https://jitpack.io'
+            credentials { username authToken }
+        }
+        // Fallback: if you have the AAR locally, place it in app/libs/
+        flatDir {
+            dirs 'app/libs'
+        }
+    }
+}
+
+rootProject.name = "MudraLink"
+include ':app'

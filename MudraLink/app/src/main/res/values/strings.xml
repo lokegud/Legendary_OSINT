@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mudra Link</string>
+
+    <!-- Connect Screen -->
+    <string name="connect_subtitle">Neural Gesture Controller</string>
+    <string name="scan_devices">Scan for Devices</string>
+    <string name="stop_scan">Stop Scanning</string>
+    <string name="initializing">Initializing...</string>
+    <string name="bluetooth_icon">Bluetooth</string>
+
+    <!-- Main Screen -->
+    <string name="status_format">Status: %1$s</string>
+    <string name="status_default">Status: Disconnected</string>
+    <string name="address_format">Device: %1$s</string>
+    <string name="address_default">Device: --</string>
+    <string name="battery_format">Battery: %1$d%%</string>
+    <string name="battery_default">Battery: --</string>
+    <string name="pressure_format">%1$d%%</string>
+    <string name="mouse_pos_format">Position: (%1$d, %2$d)</string>
+    <string name="mouse_pos_default">Position: --</string>
+    <string name="gesture_count_format">Gestures detected: %1$d</string>
+
+    <!-- Section headers -->
+    <string name="gestures_header">GESTURES</string>
+    <string name="pressure_header">FINGERTIP PRESSURE</string>
+    <string name="imu_header">IMU ORIENTATION</string>
+    <string name="air_mouse_header">AIR MOUSE</string>
+    <string name="no_gesture">Waiting...</string>
+
+    <!-- Gesture names -->
+    <string name="mid_tap">Mid Tap</string>
+    <string name="index_tap">Index Tap</string>
+    <string name="thumb_tap">Thumb</string>
+    <string name="twist">Twist</string>
+
+    <!-- Calibration -->
+    <string name="calibration_title">Calibration</string>
+    <string name="calibration_instructions">Calibrate your Mudra band for personalized gesture recognition.\n\nYou will need to perform 3 gestures repeatedly until each one is fully calibrated.</string>
+    <string name="calibration_ready">Ready to calibrate</string>
+    <string name="start_calibration">Start Calibration</string>
+    <string name="recalibrate">Recalibrate</string>
+    <string name="reset_calibration">Reset</string>
+    <string name="calibration_step_format">Step %1$d of %2$d: %3$s</string>
+    <string name="calibration_progress_detail">%1$s - %2$d%% (%3$s quality)</string>
+    <string name="calibration_success">All gestures calibrated successfully!</string>
+    <string name="calibrate">Calibrate Gestures</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="account_section">ACCOUNT</string>
+    <string name="device_section">DEVICE</string>
+    <string name="mudra_email_hint">Mudra Developer Email</string>
+    <string name="save_and_authenticate">Save &amp; Authenticate</string>
+    <string name="hid_output">HID Output</string>
+    <string name="hid_output_desc">Send gestures as keyboard/mouse HID events</string>
+    <string name="keep_screen_on">Keep Screen On</string>
+    <string name="mouse_sensitivity">Mouse Sensitivity</string>
+    <string name="sensitivity_value_format">%.1f</string>
+    <string name="reset_all_settings">Reset All Settings</string>
+
+    <!-- Menu -->
+    <string name="action_calibrate">Calibrate</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_reconnect">Reconnect</string>
+</resources>

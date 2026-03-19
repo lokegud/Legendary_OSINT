@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mudra Brand Colors -->
+    <color name="mudra_blue">#FF1AA3E0</color>
+    <color name="mudra_blue_dark">#FF1176A0</color>
+    <color name="mudra_blue_light">#FFE3F5FC</color>
+
+    <!-- UI Colors -->
+    <color name="background">#FFF5F5F5</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="divider">#FFE0E0E0</color>
+    <color name="icon_grey">#FFBDBDBD</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#FF4CAF50</color>
+    <color name="error_red">#FFF44336</color>
+    <color name="warning_orange">#FFFF9800</color>
+
+    <!-- Theme -->
+    <color name="colorPrimary">@color/mudra_blue</color>
+    <color name="colorPrimaryDark">@color/mudra_blue_dark</color>
+    <color name="colorAccent">@color/mudra_blue</color>
+</resources>
